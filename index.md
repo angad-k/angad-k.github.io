@@ -84,16 +84,6 @@ You can find me writing poetry, stories and other random things in my free time.
 - Check out my [substack](https://kambli.substack.com/) to read my ramblings.
 - Check out my [public instagram page](https://www.instagram.com/kambli.text/) to check out my poetry, etc.
 
-{% if site.data.substack.posts.size > 0 %}
-**Latest on Substack**
-
-<ul class="posts">
-{%- for post in site.data.substack.posts limit: 3 %}
-  <li><a href="{{ post.url }}">{{ post.title | escape }}</a> <span class="date">{{ post.display_date }}</span></li>
-{%- endfor %}
-</ul>
-{% endif %}
-
 I have also played around with Blender and you can check out my work with it [here](https://www.angadkambli.com/Blender-miscellaneous/).
 
 ---
