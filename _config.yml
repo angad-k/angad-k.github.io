@@ -1,18 +1,40 @@
-title: Angad Kambli # your name (or website title) here
-logo: "/images/angad.jpg?raw=true" # your photo (or logo) here
-description: > # your text below (remove <br> elements if you don't need line breaks)
-  CSE'23 @ Indian Institute of Technology, Roorkee | Applications Engineer @ Oracle 
-  <br><br>
-  <a href="https://github.com/angad-k">GitHub</a> | 
-  <a href="https://www.linkedin.com/in/angad-kambli/">LinkedIn</a> | 
-  <a href="https://drive.google.com/file/d/1_MCsWU1jg4da2wddRcTyqjWf-fkI9isz/view?usp=sharing">Resume</a>
-  <br><br>
-  Write-ups:<br>
-  <a href="http://watchout.iitr.ac.in/2023/06/kambli-memoir">IITR memoir</a> <br>
-  <a href="https://godotengine.org/article/gsoc-2021-progress-report-1/#pseudolocalization">Pseudolocalization in Godot</a> <br>
-  <a href="https://kambli.substack.com/">My Substack</a> <br>
-  
+title: Angad Kambli
+logo: "/images/angad.jpg"
+
+# Sidebar (shown in _layouts/default.html)
+role: >-
+  CSE'23 @ IIT Roorkee<br>
+  Member of Technical Staff @ Ambient Security
+links:
+  - name: GitHub
+    url: https://github.com/angad-k
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/angad-kambli/
+  - name: Resume
+    url: https://drive.google.com/file/d/1_MCsWU1jg4da2wddRcTyqjWf-fkI9isz/view?usp=sharing
+writeups:
+  - name: IITR memoir
+    url: https://watchout.iitr.ac.in/2023/06/kambli-memoir
+  - name: Pseudolocalization in Godot
+    url: https://godotengine.org/article/gsoc-2021-progress-report-1/#pseudolocalization
+  - name: My Substack
+    url: https://kambli.substack.com/
+# Uncomment once mail to this address reaches you (Cloudflare Email Routing):
+# email: hello@angadkambli.com
+
+# Search engines and link previews (jekyll-seo-tag)
+description: >-
+  Angad Kambli: Member of Technical Staff at Ambient Security and IIT Roorkee CSE '23.
+  Game developer, graphics tinkerer and writer.
+url: https://www.angadkambli.com
+lang: en
+
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:
-- jekyll-remote-theme
-google_analytics: UA-000000-0 # your Google Analytics tracking ID here
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - LICENSE
+  - scripts

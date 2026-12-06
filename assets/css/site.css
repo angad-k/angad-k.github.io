@@ -1,0 +1,63 @@
+/* Overrides on top of the Minimal theme (assets/css/style.css, from remote_theme).
+   Keeps the theme's look; adds a phone-first header, dark mode and calmer links. */
+
+/* Links: the theme turns hovered links bold, which makes text jump. Underline instead.
+   #1f6fb0 keeps the theme's blue but reaches 5.2:1 on white (the theme's #267CB9 is 4.5). */
+a { color: #1f6fb0; }
+a:hover, a:focus { color: #069; font-weight: inherit; text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 2px; }
+
+/* Sidebar (desktop): same order and spacing as before. */
+header .avatar { display: block; width: 270px; height: auto; margin: 0 0 12px; }
+header .role { margin: 0 0 20px; }
+header .links { margin: 0 0 20px; }
+header .writeups { margin: 0 0 20px; }
+header .writeups a { display: block; }
+
+section img { height: auto; }
+
+/* "Latest on Substack" */
+.posts { list-style: none; padding: 0; margin: 0 0 20px; }
+.posts li { margin: 0 0 10px; }
+.posts .date { display: block; font-size: 12px; color: #8a8a8a; }
+
+/* Phones and narrow windows: name, role and links first, beside a small round photo. */
+@media screen and (max-width: 960px) {
+  header {
+    padding-right: 0;
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    grid-template-areas:
+      "avatar name"
+      "avatar role"
+      "avatar links"
+      "writeups writeups";
+    column-gap: 16px;
+    margin-bottom: 20px;
+  }
+  header h1 { grid-area: name; align-self: end; margin: 0 0 4px; font-size: 26px; }
+  header .avatar { grid-area: avatar; align-self: center; width: 88px; height: 88px; margin: 0; border-radius: 50%; object-fit: cover; }
+  header .role { grid-area: role; margin: 0 0 4px; line-height: 1.4; }
+  header .links { grid-area: links; align-self: start; margin: 0; }
+  header .writeups { grid-area: writeups; display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 16px 0 0; }
+  header .writeups a { display: inline; }
+}
+
+/* Dark mode follows the system setting. */
+@media (prefers-color-scheme: dark) {
+  body { background-color: #17191d; color: #a7afba; }
+  h1, h2, h3, h4, h5, h6, strong, dt, th { color: #eef1f4; }
+  h2 { color: #e3e7ec; }
+  h3, h4, h5, h6 { color: #d6dbe1; }
+  a { color: #6cb4f5; }
+  a:hover, a:focus { color: #a3d0fa; }
+  hr { background: #2b3038; }
+  blockquote { border-left-color: #2b3038; }
+  th, td { border-bottom-color: #2b3038; }
+  code, pre { color: #d6dbe1; }
+  pre, .highlight { background-color: #1f2329; border-color: #2b3038; }
+  .posts .date { color: #7d8692; }
+}
+@media screen and (prefers-color-scheme: dark) and (max-width: 960px) {
+  section { border-color: #2b3038; }
+}
