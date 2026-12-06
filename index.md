@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Angad Kambli
-description: "Angad Kambli: Member of Technical Staff at Ambient Security and IIT Roorkee CSE '23. Game developer, graphics tinkerer and writer."
+description: "Angad Kambli: Member of Technical Staff at Ambient Security and IIT Roorkee CSE ’23. Game developer, graphics tinkerer and writer."
 image: /images/og.png
 ---
 
