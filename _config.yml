@@ -19,8 +19,8 @@ writeups:
     url: https://godotengine.org/article/gsoc-2021-progress-report-1/#pseudolocalization
   - name: My Substack
     url: https://kambli.substack.com/
-# Uncomment once mail to this address reaches you (Cloudflare Email Routing):
-# email: hello@angadkambli.com
+# Forwarded to Gmail by Cloudflare Email Routing (rule "hello@ to Gmail").
+email: hello@angadkambli.com
 
 # Search engines and link previews (jekyll-seo-tag)
 description: >-
