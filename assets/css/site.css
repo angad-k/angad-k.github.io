@@ -1,5 +1,5 @@
 /* Overrides on top of the Minimal theme (assets/css/style.css, from remote_theme).
-   Keeps the theme's look; adds a phone-first header, dark mode and calmer links. */
+   Keeps the theme's look (light only); adds a phone-first header and calmer links. */
 
 /* Links: the theme turns hovered links bold, which makes text jump. Underline instead.
    #1f6fb0 keeps the theme's blue but reaches 5.2:1 on white (the theme's #267CB9 is 4.5). */
@@ -36,22 +36,4 @@ section img { height: auto; }
   header .links { grid-area: links; align-self: start; margin: 0; }
   header .writeups { grid-area: writeups; display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 16px 0 0; }
   header .writeups a { display: inline; }
-}
-
-/* Dark mode follows the system setting. */
-@media (prefers-color-scheme: dark) {
-  body { background-color: #17191d; color: #a7afba; }
-  h1, h2, h3, h4, h5, h6, strong, dt, th { color: #eef1f4; }
-  h2 { color: #e3e7ec; }
-  h3, h4, h5, h6 { color: #d6dbe1; }
-  a { color: #6cb4f5; }
-  a:hover, a:focus { color: #a3d0fa; }
-  hr { background: #2b3038; }
-  blockquote { border-left-color: #2b3038; }
-  th, td { border-bottom-color: #2b3038; }
-  code, pre { color: #d6dbe1; }
-  pre, .highlight { background-color: #1f2329; border-color: #2b3038; }
-}
-@media screen and (prefers-color-scheme: dark) and (max-width: 960px) {
-  section { border-color: #2b3038; }
 }

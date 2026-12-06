@@ -2,7 +2,7 @@
 
 Source of my personal site, served by GitHub Pages behind Cloudflare.
 
-- Jekyll with the [Minimal](https://github.com/pages-themes/minimal) theme (`remote_theme`), a custom layout in `_layouts/default.html`, and overrides for the phone layout and dark mode in `assets/css/site.css`.
+- Jekyll with the [Minimal](https://github.com/pages-themes/minimal) theme (`remote_theme`), a custom layout in `_layouts/default.html`, and overrides for the phone layout and links in `assets/css/site.css`. Light mode only.
 - The sidebar (role, links, write-ups) lives in `_config.yml`; the page itself is `index.md`.
 - Other repositories publish their own GitHub Pages under this domain: `/VibeWeb/`, `/ProcSDF/`, `/GLSL-shaders/`, `/WASM-particle-system/` and `/Blender-miscellaneous/`. Moving this site off GitHub Pages would break those paths.
 
