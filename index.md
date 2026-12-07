@@ -36,44 +36,9 @@ As a part of Google Summer of Code'21, I worked on adding the pseudolocalization
 
 ## And then, a lot of games 🕹️
 
-**Outrun Chase** \| [This was featured in GodotCon!](https://www.youtube.com/watch?v=CrOI5HUAPCg&t=7993s)
+They now have a home of their own: **[Studio.Kambli](https://studio.angadkambli.com)**, the games and experiments I've made with friends. Most of them play right in your browser.
 
-<img src="images/OutrunChase.png" alt="Screenshot of Outrun Chase"/>
-
----
-
-**Molotov Madness, a skill-based top-down chaotic game** <br>
-Made in the Godot game engine \| [Code](https://github.com/twaritwaikar/molotov-madness) \| [Download and play](https://twaritwaikar.itch.io/molotov-madness)
-
-![Screenshot of Molotov Madness](https://github.com/user-attachments/assets/1086b7b6-463e-4002-b3de-7d8305eebc92)
-
----
-
-**Vibe, a musical, minimalistic game** <br>
-Made in the Godot game engine \| [Code](https://github.com/r41k0u/Vibe) \| [Play](https://www.angadkambli.com/VibeWeb/)
-
-![Screenshot of Vibe](https://github.com/user-attachments/assets/648aad1e-29c3-4473-a6ab-941beee07f4e)
-
----
-
-**Enchant, an endless 2d runner**  <br>
-Made in the Godot game engine \| [Code](https://github.com/angad-k/Enchant) \| [Play](https://mayankmittal1.github.io/enchant.github.io/)
-
-![Screenshot of Enchant](https://github.com/user-attachments/assets/16a1bdcf-b932-4f01-9485-cfebd5cb319f)
-
----
-
-**Sentience, a sci-fi 2D platformer** <br>
-Made in the Godot game engine \| [Code](https://github.com/Org-Placeholder/Sentience) \| [Gameplay Demo](https://www.youtube.com/watch?v=a57FwxNgt0s)
-
-![Screenshot of Sentience](https://github.com/user-attachments/assets/14ce083e-c967-49ea-b47b-4327767a2430)
-
----
-
-**Da'Chess, 3D chess** <br>
-Made in React using React Three Fiber \| [Code](https://github.com/angad-k/crypto-chess) \| [Gameplay Demo](https://www.youtube.com/watch?v=yew42WeQ9-g)
-
-![Screenshot of Da'Chess](https://github.com/user-attachments/assets/3350ab44-34e5-46f9-91c0-dfc7db1c4f96)
+[![Studio.Kambli: SKYBONK!, Outrun Chase, Molotov Madness, Lazy Arcade and Sentience as boxes on a shelf. 7 games and 4 experiments by Angad Kambli and friends.](images/studio.png)](https://studio.angadkambli.com)
 
 ---
 
