@@ -1,12 +1,12 @@
 ---
 layout: default
 title: Angad Kambli
-description: "Angad Kambli: Member of Technical Staff at Ambient Security and IIT Roorkee CSE ’23. Game developer, graphics tinkerer and writer."
+description: "Angad Kambli: Member of Technical Staff at Skayte and IIT Roorkee CSE ’23. Game developer, graphics tinkerer and writer."
 image: /images/og.png
 ---
 
 ## Hey there 👋
-I am Angad Kambli - A CSE graduate from the Indian Institute of Technology, Roorkee - currently working as a Member of Technical Staff at Ambient Security.
+I am Angad Kambli - A CSE graduate from the Indian Institute of Technology, Roorkee - currently working as a Member of Technical Staff at Skayte.
 
 **Now:** Clauding my way through life, building stuff, writing stuff and making my first Marathi Poetry Album!
 

@@ -4,7 +4,7 @@ logo: "/images/angad.jpg"
 # Sidebar (shown in _layouts/default.html)
 role: >-
   CSE'23 @ IIT Roorkee<br>
-  Member of Technical Staff @ Ambient Security
+  Member of Technical Staff @ Skayte
 links:
   - name: GitHub
     url: https://github.com/angad-k
@@ -24,7 +24,7 @@ email: hello@angadkambli.com
 
 # Search engines and link previews (jekyll-seo-tag)
 description: >-
-  Angad Kambli: Member of Technical Staff at Ambient Security and IIT Roorkee CSE ’23.
+  Angad Kambli: Member of Technical Staff at Skayte and IIT Roorkee CSE ’23.
   Game developer, graphics tinkerer and writer.
 url: https://www.angadkambli.com
 lang: en
